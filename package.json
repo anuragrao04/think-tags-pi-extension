@@ -1,0 +1,11 @@
+{
+  "name": "think-tags",
+  "version": "1.0.0",
+  "description": "Pi extension that splits <think> tags into collapsible thinking blocks in assistant messages",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "author": "anuragrao",
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
